@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Buscador de repositorios de GitHub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="contenedor">
+      <header class="encabezado">
+        <span class="logo" aria-hidden="true"></span>
+        <h1>Buscador de repositorios de GitHub</h1>
+      </header>
+
+      <label class="etiqueta" for="lenguaje">Lenguaje de programación</label>
+      <div class="selector">
+        <select id="lenguaje">
+          <option value="">Selecciona un lenguaje</option>
+        </select>
+      </div>
+
+      <!-- Aquí se dibujan los estados: vacío, cargando, error y repositorio -->
+      <section id="resultado" aria-live="polite"></section>
+
+      <button type="button" id="refrescar" class="boton boton-refrescar" hidden>
+        Refrescar
+      </button>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
